@@ -1,0 +1,2563 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#"
+    xmlns:rdaa="http://rdaregistry.info/Elements/a/"
+    xmlns:vcard="http://www.w3.org/2006/vcard/ns#"
+    xmlns:rdac="http://rdaregistry.info/Elements/c/"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000169641">
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2010088847"/>
+    <rdaa:P50097>
+      <rdf:Description rdf:about="https://sws.geonames.org/2510769/">
+        <rdfs:label xml:lang="es">España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50097>
+    <rdaa:P50411>Rhei, Sofía, 1978-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/87528832"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/87528832"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2010088847"/>
+    <rdaa:P50116>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/demographicTerms/dg2015060358">
+        <rdfs:label xml:lang="es">mujer</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50116>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3117735/">
+        <rdfs:label xml:lang="es">Madrid, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85103733#concept">
+        <rdfs:label xml:lang="es">Poetas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50121>1978</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078267777"/>
+    <rdfs:label>Rhei, Sofía, 1978-</rdfs:label>
+    <rdaa:P50102>
+      <rdf:Description rdf:about="http://id.loc.gov/vocabulary/languages/spa">
+        <rdfs:label xml:lang="es">español</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50102>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85136974#concept">
+        <rdfs:label xml:lang="es">Traductores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078267777"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85092863#concept">
+        <rdfs:label xml:lang="es">Novelistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000173283">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059453267"/>
+    <rdfs:label>Gil, Juan Manuel, 1979-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2004110584"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059453267"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85009793#concept">
+        <rdfs:label xml:lang="es">Autores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/66191988"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2521886/">
+        <rdfs:label xml:lang="es">Almería, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50116>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/demographicTerms/dg2015060359">
+        <rdfs:label xml:lang="es">hombre</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50116>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2004110584"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Gil, Juan Manuel, 1979-</rdaa:P50411>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85028378#concept">
+        <rdfs:label xml:lang="es">Maestros universitarios</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/66191988"/>
+    <rdaa:P50121>1979</rdaa:P50121>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179529">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/87494955"/>
+    <rdfs:label>Abad Agustín, José Florencio</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50412>Agustín, José Florencio Abad</rdaa:P50412>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50412>Abad, J. Florencio</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50411>Abad Agustín, José Florencio</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000060776282"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/87494955"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000060776282"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179585">
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85040850#concept">
+        <rdfs:label xml:lang="es">Economía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdfs:label>Ruiz Marcos, José Manuel, 1926-</rdfs:label>
+    <rdaa:P50412>Marcos, José Manuel Ruiz, 1926-</rdaa:P50412>
+    <rdaa:P50121>1926</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1071502"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078698956"/>
+    <rdaa:P50411>Ruiz Marcos, José Manuel, 1926-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2008015983"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078698956"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3107317/">
+        <rdfs:label xml:lang="es">Ujo, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2008015983"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1071502"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85104440#concept">
+        <rdfs:label xml:lang="es">Ciencia política</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179561">
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2267057/">
+        <rdfs:label xml:lang="es">Lisboa, Portugal</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50412>Carvalho, Bernardo, 1973-</rdaa:P50412>
+    <rdaa:P50097>
+      <rdf:Description rdf:about="https://sws.geonames.org/2264397/">
+        <rdfs:label xml:lang="es">Portugal</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50097>
+    <rdaa:P50412>Pego de Carvalho, Bernardo, 1973-</rdaa:P50412>
+    <rdaa:P50411>Carvalho, Bernardo P., 1973-</rdaa:P50411>
+    <rdfs:label>Carvalho, Bernardo P., 1973-</rdfs:label>
+    <rdaa:P50412>Carvalho, Bernardo Pego de, 1973-</rdaa:P50412>
+    <rdaa:P50102>
+      <rdf:Description rdf:about="http://id.loc.gov/vocabulary/languages/por">
+        <rdfs:label xml:lang="es">portugués</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50102>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50121>1973</rdaa:P50121>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85064419#concept">
+        <rdfs:label xml:lang="es">Ilustradores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2016106369"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/100034996"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2016106369"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85064408#concept">
+        <rdfs:label xml:lang="es">Ilustración de libros</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/100034996"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179039">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000046297955"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2008027404"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/36719450"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000046297955"/>
+    <rdaa:P50121>1975</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3117331/">
+        <rdfs:label xml:lang="es">Martorell, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Martínez-Belli, Laura, 1975-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/36719450"/>
+    <rdfs:label>Martínez-Belli, Laura, 1975-</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2008027404"/>
+    <rdaa:P50412>Belli, Laura Martínez-, 1975-</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178875">
+    <rdaa:P50120>2023-01-30</rdaa:P50120>
+    <rdfs:label>Ravelo, Alexis</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/73302829"/>
+    <rdaa:P50121>1971-08-20</rdaa:P50121>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2515270/">
+        <rdfs:label xml:lang="es">Las Palmas, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Ravelo, Alexis</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000110293773"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2007028235"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000110293773"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2007028235"/>
+    <rdaa:P50412>Ravelo Betancor, Alexis</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q5666410"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q5666410"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/73302829"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000173282">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000498185209"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/4168286086757270161"/>
+    <rdfs:label>Villajos, Rosario, 1978-</rdfs:label>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000498185209"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q63383097"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2017058983"/>
+    <rdaa:P50109>
+      <rdf:Description rdf:about="https://sws.geonames.org/2643743/">
+        <rdfs:label xml:lang="es">Londres, Inglaterra</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50109>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/4168286086757270161"/>
+    <rdaa:P50121>1978</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2017058983"/>
+    <rdaa:P50411>Villajos, Rosario, 1978-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q63383097"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179586">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000118379125"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/ns2014004979"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/169465658"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/ns2014004979"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Sánchez Pacheco, Bianca Estela, 1982-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000118379125"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/169465658"/>
+    <rdaa:P50121>1982</rdaa:P50121>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85100821#concept">
+        <rdfs:label xml:lang="es">Filología</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50412>Pacheco, Bianca Estela Sánchez, 1982-</rdaa:P50412>
+    <rdfs:label>Sánchez, Bianca Estela, 1982-</rdfs:label>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2511306/">
+        <rdfs:label xml:lang="es">Sanlúcar de Barrameda, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Sánchez, Bianca Estela, 1982-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179574">
+    <rdfs:label>Montfort, Vanessa, 1975-</rdfs:label>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000108323320"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q6159539"/>
+    <rdaa:P50121>1975</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/160800145"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3128760/">
+        <rdfs:label xml:lang="es">Barcelona, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Montfort, Vanessa, 1975-</rdaa:P50411>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/160800145"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000108323320"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q6159539"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2010196590"/>
+    <rdaa:P50412>Montfort Écija, Vanessa, 1975-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2010196590"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85039342#concept">
+        <rdfs:label xml:lang="es">Dramaturgos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000165911">
+    <rdaa:P50412>Sanz, Elvira Sastre, 1992-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2014072399"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/310682473"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3109256/">
+        <rdfs:label xml:lang="es">Segovia, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000436970172"/>
+    <rdaa:P50412>Sastre Sanz, Elvira, 1992-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2014072399"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/310682473"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50115>Sastre Sanz</rdaa:P50115>
+    <rdfs:label>Sastre, Elvira, 1992-</rdfs:label>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000436970172"/>
+    <rdaa:P50121>1992</rdaa:P50121>
+    <rdaa:P50411>Sastre, Elvira, 1992-</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179562">
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh98005508#concept">
+        <rdfs:label xml:lang="es">Ensayistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50428>Amalfi, Francis</rdaa:P50428>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/120687008"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdfs:label>Miralles, Francesc, 1968-</rdfs:label>
+    <rdaa:P50412>Miralles Contijoch, Francesc</rdaa:P50412>
+    <rdaa:P50121>1968</rdaa:P50121>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85054411#concept">
+        <rdfs:label xml:lang="es">Filología alemana</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2003045467"/>
+    <rdaa:P50102>
+      <rdf:Description rdf:about="http://id.loc.gov/vocabulary/languages/cat">
+        <rdfs:label xml:lang="es">catalán</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50102>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85070736#concept">
+        <rdfs:label xml:lang="es">Periodismo</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2003045467"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/120687008"/>
+    <rdaa:P50428>Percy, Allan, 1968-</rdaa:P50428>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85089027#concept">
+        <rdfs:label xml:lang="es">Músicos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q8962193"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000009722510X"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000009722510X"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q8962193"/>
+    <rdaa:P50411>Miralles, Francesc, 1968-</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <rdaa:P50412>Contijoch, Francesc Miralles</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179026">
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/4407991"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2008060694"/>
+    <rdaa:P50121>1972</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/4407991"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85132964#concept">
+        <rdfs:label xml:lang="es">Maestros</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85070788#concept">
+        <rdfs:label xml:lang="es">Periodistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3104324/">
+        <rdfs:label xml:lang="es">Zaragoza, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q3572355"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000115585994"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2008060694"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q3572355"/>
+    <rdfs:label>Esteban Erlés, Patricia</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50412>Erlés, Patricia Esteban</rdaa:P50412>
+    <rdaa:P50411>Esteban Erlés, Patricia</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000115585994"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178874">
+    <rdaa:P50412>Hernández, Álvaro García, 1976-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2018022801"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059705874"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85041161#concept">
+        <rdfs:label xml:lang="es">Educadores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85100820#concept">
+        <rdfs:label xml:lang="es">Filólogos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/9329160667904903560006"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059705874"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/9329160667904903560006"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q139103663"/>
+    <rdaa:P50411>García Hernández, Álvaro, 1976-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q139103663"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2511455/">
+        <rdfs:label xml:lang="es">Sant Antoni, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2018022801"/>
+    <rdaa:P50121>1976</rdaa:P50121>
+    <rdfs:label>García Hernández, Álvaro, 1976-</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000067976">
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/21926935"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q6004777"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/21926935"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000119328303"/>
+    <rdfs:label>Zaragoza, María, 1982-</rdfs:label>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85118942#concept">
+        <rdfs:label xml:lang="es">Guionistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50121>1982</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85039342#concept"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007092614"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q6004777"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007092614"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85132964#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50411>Zaragoza, María, 1982-</rdaa:P50411>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000119328303"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179587">
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85075119#concept">
+        <rdfs:label xml:lang="es">Derecho</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdfs:label>Sánchez-Garnica, Paloma</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q54883642"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007046628"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50121>1962</rdaa:P50121>
+    <rdaa:P50411>Sánchez-Garnica, Paloma</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000115856846"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85061091#concept">
+        <rdfs:label xml:lang="es">Historiadores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/2243708"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000115856846"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/2243708"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007046628"/>
+    <rdaa:P50412>Garnica, Paloma Sánchez-</rdaa:P50412>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85061212#concept">
+        <rdfs:label xml:lang="es">Historia</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q54883642"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85075351#concept">
+        <rdfs:label xml:lang="es">Abogados</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179575">
+    <rdaa:P50411>Morales, Gracia</rdaa:P50411>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2513477/">
+        <rdfs:label xml:lang="es">Motril, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50412>Morales, Gracia Ma. (Gracia María)</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q5883906"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/17465216"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Morales, Gracia</rdfs:label>
+    <rdaa:P50121>1973</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078244460"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85126288#concept">
+        <rdfs:label xml:lang="es">Filología española</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85039342#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/nr2001034516"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/nr2001034516"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078244460"/>
+    <rdaa:P50412>Ortiz, Gracia Morales</rdaa:P50412>
+    <rdaa:P50412>Morales Ortiz, Gracia</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/17465216"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q5883906"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179025">
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000066380975"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/169356372"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000066380975"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q116008272"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q116008272"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/169356372"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2015070177"/>
+    <rdaa:P50411>Doñate, Ángeles, 1971-</rdaa:P50411>
+    <rdaa:P50121>1971</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdfs:label>Doñate, Ángeles, 1971-</rdfs:label>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2015070177"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179037">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000425175018"/>
+    <rdaa:P50121>1975-10-11</rdaa:P50121>
+    <rdfs:label>Martínez, María, 1975-</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2013075305"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50115>Martínez López</rdaa:P50115>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000425175018"/>
+    <rdaa:P50411>Martínez, María, 1975-</rdaa:P50411>
+    <rdaa:P50412>López, María Martínez, 1975-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/305991391"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/305991391"/>
+    <rdaa:P50412>Martínez López, María, 1975-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2013075305"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178873">
+    <rdaa:P50411>Biedma, Juan Ramón</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85118942#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/79207675"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2510911/">
+        <rdfs:label xml:lang="es">Sevilla, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007010438"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q58980094"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007010438"/>
+    <rdfs:label>Biedma, Juan Ramón</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85110447#concept">
+        <rdfs:label xml:lang="es">Locutores de radio</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50121>1962</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000005946293X"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000005946293X"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q58980094"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/79207675"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000173284">
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/56938627"/>
+    <rdaa:P50121>1973</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007064964"/>
+    <rdaa:P50412>López, Raquel Martínez-Gómez</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007064964"/>
+    <rdaa:P50411>Martínez-Gómez, Raquel</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/56938627"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Martínez-Gómez López, Raquel</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdfs:label>Martínez-Gómez, Raquel</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q16214581"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2522258/">
+        <rdfs:label xml:lang="es">Albacete, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000116493127"/>
+    <rdaa:P50412>Gómez López, Raquel Martínez-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q16214581"/>
+    <rdaa:P50412>Martínez, Raquel (Martínez-Gómez)</rdaa:P50412>
+    <rdaa:P50412>Gómez, Raquel Martínez-</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000116493127"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179588">
+    <rdfs:label>Smith, Andrea, 1993-</rdfs:label>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85149267#concept">
+        <rdfs:label xml:lang="es">Novela juvenil</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50489>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85005416#concept">
+        <rdfs:label xml:lang="es">Anónimos y seudónimos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50489>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3109718/">
+        <rdfs:label xml:lang="es">Santander, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q115606310"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2017110854"/>
+    <rdaa:P50411>Smith, Andrea, 1993-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/10154196752020111674"/>
+    <rdaa:P50412>Herrero, Andrea, 1993-</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2017110854"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/10154196752020111674"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q115606310"/>
+    <rdaa:P50121>1993</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179576">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/71698571"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000109145511"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50411>Muñoz Avia, Rodrigo, 1967-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2001073407"/>
+    <rdaa:P50412>Avia, Rodrigo Muñoz, 1967-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/71698571"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2001073407"/>
+    <rdaa:P50121>1967</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Muñoz Avia, Rodrigo, 1967-</rdfs:label>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000109145511"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q9070264"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9070264"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179540">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Jean, Amy, 1991-</rdfs:label>
+    <rdaa:P50412>Blanco, Carmen, 1991-</rdaa:P50412>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2520600/">
+        <rdfs:label xml:lang="es">Cádiz, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85143917#concept">
+        <rdfs:label xml:lang="es">Comunicación visual</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50411>Jean, Amy, 1991-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85118942#concept"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85088064#concept">
+        <rdfs:label xml:lang="es">Guiones cinematográficos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50121>1991</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179036">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50411>Martínez, Layla, 1987-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000456817765"/>
+    <rdfs:label>Martínez, Layla, 1987-</rdfs:label>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/4145424141786790053"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2017015450"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q122961400"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000456817765"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2017015450"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/4145424141786790053"/>
+    <rdaa:P50121>1987</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q122961400"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178949">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014111684"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3104324/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078266758"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85096653#concept">
+        <rdfs:label xml:lang="es">Pintores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014111684"/>
+    <rdfs:label>Valtueña, José María</rdfs:label>
+    <rdaa:P50121>1955</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/87434179"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078266758"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/87434179"/>
+    <rdaa:P50411>Valtueña, José María</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178872">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000080812199"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Villacastín, Rosario, 1947-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n82016309"/>
+    <rdaa:P50412>Martín Villacastín, Rosario, 1947-</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1347281"/>
+    <rdaa:P50412>Villacastín, Rosario M., 1947-</rdaa:P50412>
+    <rdaa:P50121>1947-06-02</rdaa:P50121>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000080812199"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1347281"/>
+    <rdfs:label>Villacastín, Rosa, 1947-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q6112251"/>
+    <rdaa:P50411>Villacastín, Rosa, 1947-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n82016309"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3129136/">
+        <rdfs:label xml:lang="es">Ávila, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q6112251"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178327">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2005095890"/>
+    <rdaa:P50346>
+      <rdf:Description rdf:about="https://sws.geonames.org/2907911/">
+        <rdfs:label xml:lang="es">Heidelberg, Alemania</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50346>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/no93012301">
+        <rdfs:label xml:lang="es">Universitat Autònoma de Barcelona</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Campos, Cristina</rdaa:P50411>
+    <rdaa:P50121>1975</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2005095890"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/4669709"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n79041749">
+        <rdfs:label xml:lang="es">Universität Heidelberg</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/4669709"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85062913#concept">
+        <rdfs:label xml:lang="es">Humanidades</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85133456#concept">
+        <rdfs:label xml:lang="es">Televisión</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdfs:label>Campos, Cristina</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85026014#concept">
+        <rdfs:label xml:lang="es">Cinematografía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh2008007005#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000130821">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50121>1965</rdaa:P50121>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50412>Quintana, Esperanza Mendieta</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059317417"/>
+    <rdfs:label>Mendieta Quintana, Esperanza</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/nr98008112"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/56521718"/>
+    <rdaa:P50411>Mendieta Quintana, Esperanza</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/56521718"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3104324/"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/nr98008112"/>
+    <rdaa:P50412>Mendieta, Esperanza</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059317417"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179589">
+    <rdaa:P50411>SrtaBebi</rdaa:P50411>
+    <rdaa:P50412>Srta Bebi</rdaa:P50412>
+    <rdaa:P50121>1992</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q110261357"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Fernández, Bebi</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/4152079061207111425"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2018114575"/>
+    <rdaa:P50412>Bebi, Srta.</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q110261357"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh89002994#concept">
+        <rdfs:label xml:lang="es">Criminología</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50412>Señorita Bebi</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2018114575"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/4152079061207111425"/>
+    <rdfs:label>SrtaBebi</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179577">
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85103704#concept">
+        <rdfs:label xml:lang="es">Poesía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/22161329673752130877"/>
+    <rdfs:label>Peró, Júlia</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2024063095"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2024063095"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50121>1995</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/22161329673752130877"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Peró, Júlia</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179541">
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/8161573473504522029"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85040970#concept">
+        <rdfs:label xml:lang="es">Edición</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n79139019">
+        <rdfs:label xml:lang="es">Universidad Autónoma de Madrid</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3123246/">
+        <rdfs:label xml:lang="es">El Tiemblo, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50121>1992</rdaa:P50121>
+    <rdfs:label>Morales, Irene</rdfs:label>
+    <rdaa:P50411>Morales, Irene</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/8161573473504522029"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179035">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/16153530879648700859"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2018112746"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q112743827"/>
+    <rdfs:label>Marcús Sastre, Joana</rdfs:label>
+    <rdaa:P50411>Marcús Sastre, Joana</rdaa:P50411>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85149267#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/16153530879648700859"/>
+    <rdaa:P50121>2000-06-30</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2514239/">
+        <rdfs:label xml:lang="es">Mallorca, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q112743827"/>
+    <rdaa:P50412>Sastre, Joana Marcús</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2018112746"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000171666">
+    <rdfs:label>Kellen, Alice, 1989-</rdfs:label>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2509954/">
+        <rdfs:label xml:lang="es">Valencia, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000439981838"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2015069657"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1989</rdaa:P50121>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/311430502"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2015069657"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000439981838"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/311430502"/>
+    <rdaa:P50411>Kellen, Alice, 1989-</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178326">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000083824021"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdfs:label>Rosa Camacho, Isaac, 1974-</rdfs:label>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000083824021"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/51978065"/>
+    <rdaa:P50412>Rosa, Isaac, 1974-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/51978065"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2002027666"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2002027666"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2510911/"/>
+    <rdaa:P50121>1974</rdaa:P50121>
+    <rdaa:P50411>Rosa Camacho, Isaac, 1974-</rdaa:P50411>
+    <rdaa:P50412>Camacho, Isaac Rosa, 1974-</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178871">
+    <rdfs:label>Angulo, Annuska</rdfs:label>
+    <rdaa:P50121>1971</rdaa:P50121>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3128026/">
+        <rdfs:label xml:lang="es">Bilbao, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/44019571"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/44019571"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000043856272"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85040976#concept">
+        <rdfs:label xml:lang="es">Editores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50411>Angulo, Annuska</rdaa:P50411>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2004110811"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2004110811"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000043856272"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000148486">
+    <rdaa:P50411>Trejo, Juan, 1970-</rdaa:P50411>
+    <rdaa:P50121>1970</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000115739543"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/71220067"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000115739543"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2008174276"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2008174276"/>
+    <rdaa:P50412>Trejo Álvarez, Juan, 1970-</rdaa:P50412>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/71220067"/>
+    <rdfs:label>Trejo, Juan, 1970-</rdfs:label>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n99012058">
+        <rdfs:label xml:lang="es">Universitat de Barcelona</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000171818">
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/278937899"/>
+    <rdaa:P50412>De Urturi, Eva García Sáenz, 1972-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/278937899"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2012066519"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Urturi, Eva García Sáenz de, 1972-</rdaa:P50412>
+    <rdaa:P50412>Sáenz de Urturi, Eva García, 1972-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000384897806"/>
+    <rdaa:P50109>
+      <rdf:Description rdf:about="https://sws.geonames.org/2521978/">
+        <rdfs:label xml:lang="es">Alicante, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50109>
+    <rdfs:label>García Sáenz, Eva, 1972-</rdfs:label>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3104499/">
+        <rdfs:label xml:lang="es">Vitoria, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000384897806"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2012066519"/>
+    <rdaa:P50411>García Sáenz, Eva, 1972-</rdaa:P50411>
+    <rdaa:P50412>García Sáenz de Urturi, Eva, 1972-</rdaa:P50412>
+    <rdaa:P50121>1972</rdaa:P50121>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179578">
+    <rdaa:P50411>Peyrou, Mariano, 1971-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000007825065X"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85089027#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/76086793"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3435910/">
+        <rdfs:label xml:lang="es">Buenos Aires, Argentina</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007015572"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q3291393"/>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q3291393"/>
+    <rdaa:P50121>1971</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007015572"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000007825065X"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdfs:label>Peyrou, Mariano, 1971-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/76086793"/>
+    <rdaa:P50412>Peyrou Tubert, Mariano, 1971-</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000171915">
+    <rdaa:P50121>2002</rdaa:P50121>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/114158669807327201580"/>
+    <rdaa:P50411>Rubiales, Inma, 2002-</rdaa:P50411>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85149268#concept">
+        <rdfs:label xml:lang="es">Literatura juvenil</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2521893/">
+        <rdfs:label xml:lang="es">Almendralejo, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85001086#concept">
+        <rdfs:label xml:lang="es">Publicidad</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdfs:label>Rubiales, Inma, 2002-</rdfs:label>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/2510911/"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85108753#concept">
+        <rdfs:label xml:lang="es">Relaciones públicas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/114158669807327201580"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2021121390"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2021121390"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179554">
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013031552"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/305875646"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000370123033"/>
+    <rdaa:P50121>1976</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000370123033"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50412>Fernández Morante, Sara, 1976-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q33959439"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/305875646"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013031552"/>
+    <rdfs:label>Morante, Sara, 1976-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q33959439"/>
+    <rdaa:P50411>Morante, Sara, 1976-</rdaa:P50411>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3107775/">
+        <rdfs:label xml:lang="es">Torrelavega, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179542">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Ribolleda, Jordi</rdfs:label>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85026014#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/39157523176327030915"/>
+    <rdaa:P50121>1991</rdaa:P50121>
+    <rdaa:P50412>Ribolleda Martínez, Jordi</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/39157523176327030915"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85043929#concept">
+        <rdfs:label xml:lang="es">Filología inglesa</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50411>Ribolleda, Jordi</rdaa:P50411>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3128201/">
+        <rdfs:label xml:lang="es">Berga, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179034">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1845159477799227990007"/>
+    <rdfs:label>Llamas, Enrique, 1989-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2022094420"/>
+    <rdaa:P50115>Gutiérrez Llamas</rdaa:P50115>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3104342/">
+        <rdfs:label xml:lang="es">Zamora, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1845159477799227990007"/>
+    <rdaa:P50121>1989</rdaa:P50121>
+    <rdaa:P50411>Llamas, Enrique, 1989-</rdaa:P50411>
+    <rdaa:P50412>Gutiérrez Llamas, Enrique, 1989-</rdaa:P50412>
+    <rdaa:P50412>Gutiérrez, Enrique, 1989-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2022094420"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000171776">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/300109708"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000403291122"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013042808"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/300109708"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2861650/">
+        <rdfs:label xml:lang="es">Nuremberg, Alemania</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50097>
+      <rdf:Description rdf:about="https://sws.geonames.org/2921044/">
+        <rdfs:label xml:lang="es">Alemania</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50097>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013042808"/>
+    <rdaa:P50411>Maxwell, Megan, 1965-</rdaa:P50411>
+    <rdfs:label>Maxwell, Megan, 1965-</rdfs:label>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000403291122"/>
+    <rdaa:P50121>1965</rdaa:P50121>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178959">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/73547738"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Colominas, María Teresa, 1958-</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/73547738"/>
+    <rdaa:P50121>1958</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2003082074"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000044844767"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000044844767"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3109981/">
+        <rdfs:label xml:lang="es">Santa Coloma de Gramenet, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Colominas, María Teresa, 1958-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2003082074"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178337">
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Tomé, Andrea, 1994-</rdaa:P50411>
+    <rdaa:P50121>1994-09-30</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/349144647698319618783"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/349144647698319618783"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000456390888"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3123493/">
+        <rdfs:label xml:lang="es">Ferrol, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000456390888"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2015122441"/>
+    <rdfs:label>Tomé, Andrea, 1994-</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2015122441"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179579">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/299472825"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q12256308"/>
+    <rdaa:P50121>1969</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013045977"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q12256308"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013045977"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000040308545X"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3110044/">
+        <rdfs:label xml:lang="es">San Sebastián, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000040308545X"/>
+    <rdaa:P50412>Redondo Meira, María Dolores, 1969-</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Meira, María Dolores Redondo, 1969-</rdaa:P50412>
+    <rdaa:P50411>Redondo, Dolores, 1969-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/299472825"/>
+    <rdfs:label>Redondo, Dolores, 1969-</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179555">
+    <rdaa:P50411>Luchini, Maximiliano, 1970-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q93427327"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2012124916"/>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50121>1970-11-30</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/32325634"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3432043/">
+        <rdfs:label xml:lang="es">La Plata, Argentina</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdfs:label>Luchini, Maximiliano, 1970-</rdfs:label>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q93427327"/>
+    <rdaa:P50412>Luchini, Maxi, 1970-</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000083698221"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2012124916"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/32325634"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000083698221"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179033">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2006056025"/>
+    <rdaa:P50121>1966</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2006056025"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q442512"/>
+    <rdfs:label>Liddell, Angélica, 1966-</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078278695"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/5260206"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/5260206"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q442512"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078278695"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3122453/">
+        <rdfs:label xml:lang="es">Figueres, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Liddell, Angélica, 1966-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85039342#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178958">
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/120673433"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000071035260"/>
+    <rdaa:P50102>
+      <rdf:Description rdf:about="http://id.loc.gov/vocabulary/languages/eng">
+        <rdfs:label xml:lang="es">inglés</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50102>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2009151471"/>
+    <rdaa:P50411>Chaundler, Rachel</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <rdfs:label>Chaundler, Rachel</rdfs:label>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/120673433"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000071035260"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2009151471"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000124323">
+    <rdaa:P50411>Posteguillo, S. (Santiago)</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/78132450"/>
+    <rdaa:P50121>1967</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2001147705"/>
+    <rdaa:P50412>Posteguillo Gómez, Santiago</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2001147705"/>
+    <rdfs:label>Posteguillo, S. (Santiago)</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/78132450"/>
+    <rdaa:P50115>Santiago</rdaa:P50115>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2509954/"/>
+    <rdaa:P50412>Posteguillo, Santiago</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000116775247"/>
+    <rdaa:P50412>Gómez, Santiago Posteguillo</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000116775247"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178880">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059187210"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059187210"/>
+    <rdaa:P50412>Montaño, Enrique Hernández-, 1988-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Hernández-Montaño, Enrique, 1988-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/86391696"/>
+    <rdaa:P50411>Hernández-Montaño, Enrique, 1988-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/86391696"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2009062768"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2009062768"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50121>1988</rdaa:P50121>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179556">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50120>2021-02-16</rdaa:P50120>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n80066846"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/no2005096089">
+        <rdfs:label xml:lang="es">Col·legi de Sant Jordi</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/50370245"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85006565#concept">
+        <rdfs:label xml:lang="es">Arquitectos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q2917787"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3110908/">
+        <rdfs:label xml:lang="es">Sanaüja, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n86106152">
+        <rdfs:label xml:lang="es">Universitat Politècnica de Catalunya</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2917787"/>
+    <rdaa:P50412>Margarit Consarnau, Joan</rdaa:P50412>
+    <rdaa:P50412>Margarit i Consarnau, Joan</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n80066846"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000078262861"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50121>1938-05-11</rdaa:P50121>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/cat"/>
+    <rdaa:P50412>Margarit, Juan</rdaa:P50412>
+    <rdaa:P50412>Consarnau, Joan Margarit i</rdaa:P50412>
+    <rdfs:label>Margarit, Joan</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/50370245"/>
+    <rdaa:P50411>Margarit, Joan</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000078262861"/>
+    <rdaa:P50118>
+      <rdf:Description rdf:about="https://sws.geonames.org/3109546/">
+        <rdfs:label xml:lang="es">Sant Just Desvern, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50118>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179032">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2019113492"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50412>Gismera, Eduardo</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2019113492"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+    <rdaa:P50411>Gismera Tierno, Eduardo</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1972</rdaa:P50121>
+    <rdfs:label>Gismera Tierno, Eduardo</rdfs:label>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85018297#concept">
+        <rdfs:label xml:lang="es">Ética en los negocios</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/88156563390723240770"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/88156563390723240770"/>
+    <rdaa:P50412>Tierno, Eduardo Gismera</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178957">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000115854998"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q2919423"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh90000244#concept">
+        <rdfs:label xml:lang="es">Gastrónomos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50121>1951</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1707446"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n94108717"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2919423"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000115854998"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1707446"/>
+    <rdfs:label>Casalderrey, Fina, 1951-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n94108717"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3113209/">
+        <rdfs:label xml:lang="es">Pontevedra, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Casalderrey, Fina, 1951-</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85132964#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000163825">
+    <rdaa:P50412>Prado, Bernat Castany, 1977-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/263252189"/>
+    <rdfs:label>Castany Prado, Bernat, 1977-</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50121>1977</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2008109154"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000110208081"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000110208081"/>
+    <rdaa:P50411>Castany Prado, Bernat, 1977-</rdaa:P50411>
+    <rdaa:P50428>Lanti, Dino, 1977-</rdaa:P50428>
+    <rdaa:P50318 rdf:resource="http://id.loc.gov/rwo/agents/n99012058"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2008109154"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/263252189"/>
+    <rdaa:P50412>Castany, Bernat, 1977-</rdaa:P50412>
+    <rdaa:P50412>Castany Prado, B., 1977-</rdaa:P50412>
+    <rdaa:P50346 rdf:resource="https://sws.geonames.org/3128760/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178335">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000072456008"/>
+    <rdaa:P50121>1971-08-11</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85040976#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Sierra, Javier, 1971-</rdfs:label>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n98014721"/>
+    <rdaa:P50411>Sierra, Javier, 1971-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/56838753"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/56838753"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000072456008"/>
+    <rdaa:P50115>Sierra Albert</rdaa:P50115>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n98014721"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3108126/">
+        <rdfs:label xml:lang="es">Teruel, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85061091#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179557">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1410159234545603371862"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh99001953#concept">
+        <rdfs:label xml:lang="es">Ilustraciones</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000430502247"/>
+    <rdaa:P50412>Pérez, Leonor</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdfs:label>Pérez Bustos, Leonor Alejandra</rdfs:label>
+    <rdaa:P50411>Pérez Bustos, Leonor Alejandra</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014037522"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50412>Bustos, Leonor Alejandra Pérez</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014037522"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1410159234545603371862"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000430502247"/>
+    <rdaa:P50109>
+      <rdf:Description rdf:about="https://sws.geonames.org/3871336/">
+        <rdfs:label xml:lang="es">Santiago, Chile</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50109>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000171008">
+    <rdaa:P50411>Vallejo Moreu, Irene</rdaa:P50411>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3104324/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000108590306"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2009051017"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/86323351"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2009051017"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85100820#concept"/>
+    <rdaa:P50121>1979</rdaa:P50121>
+    <rdaa:P50412>Vallejo, Irene</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/86323351"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Vallejo Moreu, Irene</rdfs:label>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000108590306"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50412>Moreu, Irene Vallejo</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179533">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/61158185702520062023"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/61158185702520062023"/>
+    <rdaa:P50411>Forner, Ana, 1979-</rdaa:P50411>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2509954/"/>
+    <rdaa:P50121>1979</rdaa:P50121>
+    <rdfs:label>Forner, Ana, 1979-</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179031">
+    <rdaa:P50411>Gabás, Luz, 1968-</rdaa:P50411>
+    <rdaa:P50412>Gabás Ariño, Luz, 1968-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/241261380"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000370084302"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3116224/">
+        <rdfs:label xml:lang="es">Monzón, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85104461#concept">
+        <rdfs:label xml:lang="es">Políticos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/241261380"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2012026197"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000370084302"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q18748483"/>
+    <rdfs:label>Gabás, Luz, 1968-</rdfs:label>
+    <rdaa:P50412>Gabás Ariño, María Luz, 1968-</rdaa:P50412>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50121>1968</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q18748483"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85043929#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85100820#concept"/>
+    <rdaa:P50115>María Luz Gabás Ariño</rdaa:P50115>
+    <rdaa:P50412>Ariño, Luz Gabás, 1968-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2012026197"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000017037">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85075351#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1936-11-09</rdaa:P50121>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85118671#concept">
+        <rdfs:label xml:lang="es">Divulgación científica</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50120>2019-05-22</rdaa:P50120>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000080834339"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000080834339"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/3857585"/>
+    <rdaa:P50411>Punset, Eduard, 1936-2019</rdaa:P50411>
+    <rdaa:P50412>Punset Casals, Eduardo, 1936-2019</rdaa:P50412>
+    <rdaa:P50412>Punset i Casals, Eduard, 1936-2019</rdaa:P50412>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85040878#concept">
+        <rdfs:label xml:lang="es">Economistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50412>Punset, Eduardo, 1936-2019</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85104461#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n83204487"/>
+    <rdaa:P50118 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/3857585"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/cat"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50412>Casals, Eduard Punset i, 1936-2019</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n83204487"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Punset, Eduard, 1936-2019</rdfs:label>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85133594#concept">
+        <rdfs:label xml:lang="es">Personalidades de televisión</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50412>Punset, Eduard, 1936-</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178956">
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+    <rdaa:P50121>1974</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000115360904"/>
+    <rdfs:label>Carmona, Rocío, 1974-</rdfs:label>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2011175677"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/168363868"/>
+    <rdaa:P50411>Carmona, Rocío, 1974-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/168363868"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2011175677"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000115360904"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85062913#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000163945">
+    <rdfs:label>Alcántara, Mariana, 1991-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85064405#concept">
+        <rdfs:label xml:lang="es">Libros ilustrados para niños</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2023022640"/>
+    <rdaa:P50121>1991</rdaa:P50121>
+    <rdaa:P50411>Alcántara, Mariana, 1991-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000508330079"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/3497158188182820260003"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/3497158188182820260003"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3530597/">
+        <rdfs:label xml:lang="es">Ciudad de México, México</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2023022640"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000508330079"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178334">
+    <rdaa:P50412>Chacón, Inma</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000116096017"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/6356023/">
+        <rdfs:label xml:lang="es">Zafra, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/24893336"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/24893336"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2004046700"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n97011870">
+        <rdfs:label xml:lang="es">Universidad Europea de Madrid</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50411>Chacón, Inmaculada</rdaa:P50411>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n79023022">
+        <rdfs:label xml:lang="es">Universidad Complutense de Madrid</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000116096017"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85039342#concept"/>
+    <rdaa:P50121>1954-06-03</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2004046700"/>
+    <rdaa:P50412>Chacón Gutiérrez, Inmaculada</rdaa:P50412>
+    <rdaa:P50412>Gutiérrez, Inmaculada Chacón</rdaa:P50412>
+    <rdaa:P50115>Chacón Gutiérrez</rdaa:P50115>
+    <rdfs:label>Chacón, Inmaculada</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000164276">
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000118639345"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000118639345"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50121>1978</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/169827529"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50412>Fernández, Francisco de Paula</rdaa:P50412>
+    <rdfs:label>Blue Jeans</rdfs:label>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2011039607"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2520118/">
+        <rdfs:label xml:lang="es">Carmona, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/169827529"/>
+    <rdaa:P50411>Blue Jeans</rdaa:P50411>
+    <rdaa:P50412>Jeans, Blue</rdaa:P50412>
+    <rdaa:P50412>Paula Fernández, Francisco de</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2011039607"/>
+    <rdaa:P50318 rdf:resource="http://id.loc.gov/rwo/agents/n97011870"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179558">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdfs:label>Muñiz, Jacobo</rdfs:label>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3123493/"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/87503477"/>
+    <rdaa:P50121>1973</rdaa:P50121>
+    <rdaa:P50411>Muñiz, Jacobo</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2010094186"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000079788742"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2010094186"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000079788742"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/87503477"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178955">
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Carbajo, Manu, 1989-</rdfs:label>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85088047#concept">
+        <rdfs:label xml:lang="es">Industria cinematográfica</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85081349#concept">
+        <rdfs:label xml:lang="es">Personal de mercadotecnia</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50121>1989</rdaa:P50121>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85149267#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/5145243763174440729"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/5145243763174440729"/>
+    <rdaa:P50411>Carbajo, Manu, 1989-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2016141478"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2016141478"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000452949840"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000452949840"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85001086#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85088067#concept">
+        <rdfs:label xml:lang="es">Productores y directores de cine</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000144557">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000090281459"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://www.wikidata.org/entity/Q1650915">
+        <rdfs:label xml:lang="es">Investigador</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000090281459"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/no92022093">
+        <rdfs:label xml:lang="es">Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (España)</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50121>1969</rdaa:P50121>
+    <rdaa:P50115>Rodríguez Suárez</rdaa:P50115>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/131771812"/>
+    <rdfs:label>Rodríguez, Mónica (Rodríguez Suárez), 1969-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50411>Rodríguez, Mónica (Rodríguez Suárez), 1969-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/131771812"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2010123419"/>
+    <rdaa:P50412>Rodríguez Suárez, Mónica, 1969-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2010123419"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3114711/">
+        <rdfs:label xml:lang="es">Oviedo, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000036657">
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/137836089"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000119566686"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2009180122"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000119566686"/>
+    <rdaa:P50121>1973</rdaa:P50121>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3435910/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/137836089"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2009180122"/>
+    <rdfs:label>Varela, Cecilia, 1973-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50411>Varela, Cecilia, 1973-</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000029989">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000121020797"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/68687109"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/68687109"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2006071923"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q9023554"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2006071923"/>
+    <rdaa:P50411>Bosch, Lolita, 1970-</rdaa:P50411>
+    <rdfs:label>Bosch, Lolita, 1970-</rdfs:label>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9023554"/>
+    <rdaa:P50121>1970</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000121020797"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179559">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000120305221"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/303954345"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50411>López Retamero, David</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2009103578"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/eng"/>
+    <rdfs:label>López Retamero, David</rdfs:label>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000120305221"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/303954345"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/2643743/"/>
+    <rdaa:P50412>Retamero, David López</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2009103578"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179535">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3110044/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85132964#concept"/>
+    <rdaa:P50121>1977</rdaa:P50121>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85126288#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Cazorla, Raúl</rdaa:P50411>
+    <rdfs:label>Cazorla, Raúl</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179041">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000427706601"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/306348174"/>
+    <rdaa:P50411>Maurel, Martín, 1963-</rdaa:P50411>
+    <rdaa:P50412>Martín Gracia, José Luis, 1963-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2014078334"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85051891#concept">
+        <rdfs:label xml:lang="es">Filología francesa</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/306348174"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3104324/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2014078334"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85118942#concept"/>
+    <rdaa:P50121>1963</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000427706601"/>
+    <rdaa:P50412>Martín, José Luis, 1963-</rdaa:P50412>
+    <rdfs:label>Maurel, Martín, 1963-</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000173136">
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n79032065">
+        <rdfs:label xml:lang="es">Universidad Nacional de Educación a Distancia</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/36605635"/>
+    <rdfs:label>Gómez Bárcena, Juan, 1984-</rdfs:label>
+    <rdaa:P50318 rdf:resource="http://id.loc.gov/rwo/agents/n79023022"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50412>Bárcena, Juan Gómez, 1984-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2003052241"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2003052241"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/36605635"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3109718/"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85077507#concept">
+        <rdfs:label xml:lang="es">Literatura</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50121>1984-12-05</rdaa:P50121>
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000012127958X"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000012127958X"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Gómez Bárcena, Juan, 1984-</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000166270">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014155805"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014155805"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/107573355"/>
+    <rdfs:label>Delgado, Miguel Ángel, 1971-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/no2009060781">
+        <rdfs:label xml:lang="es">Universidad Francisco de Vitoria</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3114711/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50411>Delgado, Miguel Ángel, 1971-</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000077530430"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000077530430"/>
+    <rdaa:P50121>1971</rdaa:P50121>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85026014#concept"/>
+    <rdaa:P50412>Delgado, Miguel A., 1971-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/107573355"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85034154#concept">
+        <rdfs:label xml:lang="es">Críticos</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178954">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2023013356"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2023013356"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85001086#concept"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/12159999605330111966"/>
+    <rdaa:P50121>1994</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/12159999605330111966"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Brune, Raquel</rdaa:P50411>
+    <rdfs:label>Brune, Raquel</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85065889#concept">
+        <rdfs:label xml:lang="es">Administración industrial</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85108753#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178332">
+    <rdaa:P50121>1993</rdaa:P50121>
+    <rdfs:label>Romero Lorenzo, Carmen</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/eng"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2024053085"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Romero Lorenzo, Carmen</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000051797778X"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2024053085"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/26171707742006602647"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000051797778X"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2510911/"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85136958#concept">
+        <rdfs:label xml:lang="es">Traducción e interpretación</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50412>Lorenzo, Carmen Romero</rdaa:P50412>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85126268#concept">
+        <rdfs:label xml:lang="es">Literatura española</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/26171707742006602647"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000006957">
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q12254503"/>
+    <rdaa:P50412>Arnáiz, Aurora</rdaa:P50412>
+    <rdaa:P50412>Amigó, Aurora Arnáiz</rdaa:P50412>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3109041/">
+        <rdfs:label xml:lang="es">Sestao, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50411>Arnáiz Amigó, Aurora</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000066363104"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85075351#concept"/>
+    <rdaa:P50121>1913-05-15</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000066363104"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85028378#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85104461#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/25845030"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/25845030"/>
+    <rdaa:P50120>2009-01-21</rdaa:P50120>
+    <rdfs:label>Arnáiz Amigó, Aurora</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50118 rdf:resource="https://sws.geonames.org/3530597/"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n50001531"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n50001531"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q12254503"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179580">
+    <rdaa:P50412>Álvarez Rico, Eugenia, 1972-</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000081321295"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/53508335"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/53508335"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q437567"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q437567"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3114711/"/>
+    <rdaa:P50411>Rico, Eugenia, 1972-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2002038248"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000081321295"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50412>Álvarez Rico, María Eugenia, 1972-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2002038248"/>
+    <rdfs:label>Rico, Eugenia, 1972-</rdfs:label>
+    <rdaa:P50121>1972</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000145461">
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2003039210"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2003039210"/>
+    <rdaa:P50121>1974</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059300463"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85039342#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059300463"/>
+    <rdfs:label>Reina, Manuel Francisco</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/32309670"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/32309670"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q5993014"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2520600/"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50411>Reina, Manuel Francisco</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q5993014"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178953">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000120220674"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q14627518"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2006076036"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/19985863"/>
+    <rdaa:P50411>Árbol, Víctor del</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q14627518"/>
+    <rdfs:label>Árbol, Víctor del</rdfs:label>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85104183#concept">
+        <rdfs:label xml:lang="es">Policía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50412>Árbol Romero, Víctor del</rdaa:P50412>
+    <rdaa:P50412>Del Árbol, Víctor</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2006076036"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000120220674"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/19985863"/>
+    <rdaa:P50121>1968</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178879">
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/313486823"/>
+    <rdfs:label>Comas, Damián</rdfs:label>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85077507#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/313486823"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2015003502"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000445285652"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85008276#concept">
+        <rdfs:label xml:lang="es">Artistas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50121>1984</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2015003502"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000445285652"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3523349/">
+        <rdfs:label xml:lang="es">Mérida, México</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50411>Comas, Damián</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179581">
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q9049556"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2005037362"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/102589897"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2005037362"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdfs:label>Riesco, Nerea, 1974-</rdfs:label>
+    <rdaa:P50115>Riesco Suárez</rdaa:P50115>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000011031938X"/>
+    <rdaa:P50412>Riesco Suárez, Nerea, 1974-</rdaa:P50412>
+    <rdaa:P50411>Riesco, Nerea, 1974-</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9049556"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000011031938X"/>
+    <rdaa:P50121>1974</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/102589897"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128026/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178952">
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3110044/"/>
+    <rdaa:P50412>Garaigordobil, Alberto Apodaca, 1955-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1955</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh98005508#concept"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85061212#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000495519904"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50411>Apodaca Garaigordobil, Alberto, 1955-</rdaa:P50411>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000495519904"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/3146822451107382926"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2016055836"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2016055836"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50318 rdf:resource="http://id.loc.gov/rwo/agents/n79032065"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/3146822451107382926"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3110044/"/>
+    <rdfs:label>Apodaca Garaigordobil, Alberto, 1955-</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000169674">
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdfs:label>Sanz, Esther, 1974-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/169424305"/>
+    <rdaa:P50411>Sanz, Esther, 1974-</rdaa:P50411>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50121>1974</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2010034955"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000011883815X"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000011883815X"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2010034955"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/169424305"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179538">
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/5161816213127721415"/>
+    <rdaa:P50411>Gise, Pol</rdaa:P50411>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/5161816213127721415"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1992</rdaa:P50121>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85000744#concept">
+        <rdfs:label xml:lang="es">Actores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh2015001935#concept">
+        <rdfs:label xml:lang="es">Personalidades de internet</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdfs:label>Gise, Pol</rdfs:label>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178878">
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh88002990#concept">
+        <rdfs:label xml:lang="es">Periodistas de televisión</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014114257"/>
+    <rdaa:P50411>Barneda, Sandra</rdaa:P50411>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014114257"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/110146331997318692998"/>
+    <rdaa:P50412>Barneda Valls, Sandra</rdaa:P50412>
+    <rdaa:P50121>1975-10-04</rdaa:P50121>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85133601#concept">
+        <rdfs:label xml:lang="es">Productores y directores de televisión</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q5934860"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000459566228"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/110146331997318692998"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000459566228"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q5934860"/>
+    <rdfs:label>Barneda, Sandra</rdfs:label>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000109343">
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh2011005653#concept">
+        <rdfs:label xml:lang="es">Metaética</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85075139#concept">
+        <rdfs:label xml:lang="es">Derecho--Filosofía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1062158005990202100001"/>
+    <rdaa:P50318>
+      <rdf:Description rdf:about="http://id.loc.gov/rwo/agents/n81032224">
+        <rdfs:label xml:lang="es">Universidad Nacional Autónoma de México. Instituto de Investigaciones Filosóficas</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50318>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1062158005990202100001"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85045096#concept">
+        <rdfs:label xml:lang="es">Ética</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104 rdf:resource="http://www.wikidata.org/entity/Q1650915"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2012042599"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2012042599"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q105368646"/>
+    <rdaa:P50412>Sánchez, Pau Luque</rdaa:P50412>
+    <rdaa:P50114>pls2001@gmail.com</rdaa:P50114>
+    <rdaa:P50411>Luque Sánchez, Pau</rdaa:P50411>
+    <rdfs:label>Luque Sánchez, Pau</rdfs:label>
+    <rdaa:P50412>Luque, Pau</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q105368646"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178951">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000417054005"/>
+    <rdaa:P50411>Alonso Frayle, Elena, 1965-</rdaa:P50411>
+    <rdfs:label>Alonso Frayle, Elena, 1965-</rdfs:label>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q73910239"/>
+    <rdaa:P50121>1965</rdaa:P50121>
+    <rdaa:P50412>Frayle, Elena Alonso, 1965-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/305046651"/>
+    <rdaa:P50109>
+      <rdf:Description rdf:about="https://sws.geonames.org/2950159/">
+        <rdfs:label xml:lang="es">Berlín, Alemania</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50109>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128026/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/305046651"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013083951"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013083951"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000417054005"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q73910239"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000162632">
+    <rdaa:P50109 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000111972524"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/162981542"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85136974#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013104871"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000111972524"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013104871"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/162981542"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdfs:label>Miguel, Luna, 1990-</rdfs:label>
+    <rdaa:P50411>Miguel, Luna, 1990-</rdaa:P50411>
+    <rdaa:P50121>1990-11-06</rdaa:P50121>
+    <rdaa:P50412>Miguel Santos, Luna, 1990-</rdaa:P50412>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85103722#concept">
+        <rdfs:label xml:lang="es">Poesía moderna</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85103733#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179583">
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014152887"/>
+    <rdfs:label>Ripoll, Ana, 1971-</rdfs:label>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000108535489"/>
+    <rdaa:P50411>Ripoll, Ana, 1971-</rdaa:P50411>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85077507#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50412>Arrojo, Ana Ripoll, 1971-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014152887"/>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/161068022"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/161068022"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000108535489"/>
+    <rdaa:P50121>1971</rdaa:P50121>
+    <rdaa:P50115>Ripoll Arrojo</rdaa:P50115>
+    <rdaa:P50412>Ripoll Arrojo, Ana, 1971-</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179029">
+    <rdaa:P50121>1995</rdaa:P50121>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85100849#concept">
+        <rdfs:label xml:lang="es">Filosofía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/1146822212007381649"/>
+    <rdaa:P50412>De la Fuente, Julia, 1995-</rdaa:P50412>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85149268#concept"/>
+    <rdaa:P50411>Fuente, Julia de la, 1995-</rdaa:P50411>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/1146822212007381649"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85133052#concept">
+        <rdfs:label xml:lang="es">Enseñanza</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh92000388#concept">
+        <rdfs:label xml:lang="es">Maestros de filosofía</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3124132/">
+        <rdfs:label xml:lang="es">Cuenca, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50412>La Fuente, Julia de, 1995-</rdaa:P50412>
+    <rdfs:label>Fuente, Julia de la, 1995-</rdfs:label>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2024040789"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2024040789"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178950">
+    <rdfs:label>Abelló, Marta, 1972-</rdfs:label>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2021050092"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2021050092"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/265904640"/>
+    <rdaa:P50411>Abelló, Marta, 1972-</rdaa:P50411>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/265904640"/>
+    <rdaa:P50121>1972</rdaa:P50121>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178877">
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000109195287"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2006068392"/>
+    <rdaa:P50412>Jurado, J. G.</rdaa:P50412>
+    <rdfs:label>Gómez-Jurado, Juan</rdfs:label>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/79559224"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50412>Jurado, Juan Gómez-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q1634870"/>
+    <rdaa:P50121>1977-12-16</rdaa:P50121>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/79559224"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000109195287"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q1634870"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2006068392"/>
+    <rdaa:P50411>Gómez-Jurado, Juan</rdaa:P50411>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000173276">
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q6003643"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q6003643"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50412>Duenjas, Marija, 1964-</rdaa:P50412>
+    <rdfs:label>Dueñas, María, 1964-</rdfs:label>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/86445349"/>
+    <rdaa:P50411>Dueñas, María, 1964-</rdaa:P50411>
+    <rdaa:P50412>Dueñas Vinuesa, María, 1964-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2009055197"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/000000012029979X"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2512177/">
+        <rdfs:label xml:lang="es">Puertollano, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50412>Vinuesa, María Dueñas, 1964-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/86445349"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2009055197"/>
+    <rdaa:P50121>1964</rdaa:P50121>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/000000012029979X"/>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000169749">
+    <rdaa:P50115>Vílchez Donate</rdaa:P50115>
+    <rdaa:P50097 rdf:resource="https://sws.geonames.org/2510769/"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2016053866"/>
+    <rdaa:P50412>Vílchez Donate, Victoria, 1980-</rdaa:P50412>
+    <rdfs:label>Vílchez, Victoria, 1980-</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000501733887"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2016053866"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000501733887"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/313411714"/>
+    <rdaa:P50121>1980</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50411>Vílchez, Victoria, 1980-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/313411714"/>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/2511174/">
+        <rdfs:label xml:lang="es">Tenerife, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179584">
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50411>Ruescas, Javier, 1987-</rdaa:P50411>
+    <rdaa:P50412>Sánchez, Javier Ruescas, 1987-</rdaa:P50412>
+    <rdfs:label>Ruescas, Javier, 1987-</rdfs:label>
+    <rdaa:P50100 rdf:resource="http://id.loc.gov/authorities/sh85070736#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2014039523"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2014039523"/>
+    <rdaa:P50412>Ruescas Sánchez, Javier, 1987-</rdaa:P50412>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000071545906"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q23907072"/>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85033847#concept">
+        <rdfs:label xml:lang="es">Escritura creativa</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1987</rdaa:P50121>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000071545906"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/100932733"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q23907072"/>
+    <rdaa:P50115>Ruescas Sánchez</rdaa:P50115>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/100932733"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179572">
+    <rdfs:label>Iturbe, Antonio, 1967-</rdfs:label>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85048050#concept">
+        <rdfs:label xml:lang="es">Novela</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50100>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85023598#concept">
+        <rdfs:label xml:lang="es">Literatura infantil</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50100>
+    <rdaa:P50412>González Iturbe, Antonio, 1967-</rdaa:P50412>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85041161#concept"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2007094804"/>
+    <rdaa:P50115>Antonio González</rdaa:P50115>
+    <rdaa:P50411>Iturbe, Antonio, 1967-</rdaa:P50411>
+    <rdaa:P50412>Iturbe, Antonio G., 1967-</rdaa:P50412>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000059367350"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q28890305"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/39161146"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/39161146"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2007094804"/>
+    <rdaa:P50121>1967-03-07</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q28890305"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3104324/"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000059367350"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179560">
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2016063401"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85064419#concept"/>
+    <rdaa:P50104>
+      <rdf:Description rdf:about="http://id.loc.gov/authorities/sh85037212#concept">
+        <rdfs:label xml:lang="es">Diseñadores</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50104>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/306350510"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3117735/"/>
+    <rdaa:P50121>1981</rdaa:P50121>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdfs:label>Rodríguez, Lola, 1981-</rdfs:label>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000453095613"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2016063401"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/306350510"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000453095613"/>
+    <rdaa:P50412>Soler, Lola Rodríguez, 1981-</rdaa:P50412>
+    <rdaa:P50411>Rodríguez, Lola, 1981-</rdaa:P50411>
+    <rdaa:P50412>Rodríguez Soler, Lola, 1981-</rdaa:P50412>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000179028">
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000360143786"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9078944"/>
+    <rdaa:P50318 rdf:resource="http://id.loc.gov/rwo/agents/no93012301"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000360143786"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q9078944"/>
+    <rdaa:P50411>Fernández-Vidal, Sonia, 1978-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2011186570"/>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2011186570"/>
+    <rdaa:P50412>Vidal, Sonia Fernández-, 1978-</rdaa:P50412>
+    <rdfs:label>Fernández-Vidal, Sonia, 1978-</rdfs:label>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/220705764"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/220705764"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50121>1978-03-08</rdaa:P50121>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/3128760/"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178961">
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/296383234"/>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000401549409"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060358"/>
+    <rdaa:P50119 rdf:resource="https://sws.geonames.org/2510911/"/>
+    <rdaa:P50412>López, María de los Reyes Calvillo, 1994-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000401549409"/>
+    <rdaa:P50411>Doisneau, Emily, 1994-</rdaa:P50411>
+    <rdaa:P50121>1994-03</rdaa:P50121>
+    <rdfs:label>Doisneau, Emily, 1994-</rdfs:label>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50412>Calvillo López, María de los Reyes, 1994-</rdaa:P50412>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/no2013025849"/>
+    <rdaa:P50412>Calvillo López, Reyes, 1994-</rdaa:P50412>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/296383234"/>
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/no2013025849"/>
+  </rdac:C10004>
+  <rdac:C10004 rdf:about="https://omarherdez.github.io/autoridadesTFM/autoridades.rdf#MX011000178876">
+    <rdaa:P50094 rdf:resource="http://id.loc.gov/rwo/agents/n2011081039"/>
+    <rdaa:P50116 rdf:resource="http://id.loc.gov/authorities/demographicTerms/dg2015060359"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85009793#concept"/>
+    <rdaa:P50102 rdf:resource="http://id.loc.gov/vocabulary/languages/spa"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85092863#concept"/>
+    <rdaa:P50104 rdf:resource="http://id.loc.gov/authorities/sh85070788#concept"/>
+    <rdaa:P50411>Jabois, Manuel, 1978-</rdaa:P50411>
+    <rdaa:P50094 rdf:resource="http://www.wikidata.org/entity/Q9027866"/>
+    <rdaa:P50121>1978-07-30</rdaa:P50121>
+    <owl:sameAs rdf:resource="http://id.loc.gov/rwo/agents/n2011081039"/>
+    <rdaa:P50412>Jabois Sueiro, Manuel, 1978-</rdaa:P50412>
+    <owl:sameAs rdf:resource="https://isni.org/isni/0000000357961198"/>
+    <rdaa:P50094 rdf:resource="https://isni.org/isni/0000000357961198"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9027866"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/204629229"/>
+    <rdaa:P50094 rdf:resource="http://viaf.org/viaf/204629229"/>
+    <rdfs:label>Jabois, Manuel, 1978-</rdfs:label>
+    <rdaa:P50119>
+      <rdf:Description rdf:about="https://sws.geonames.org/3110610/">
+        <rdfs:label xml:lang="es">Sangenjo, España</rdfs:label>
+      </rdf:Description>
+    </rdaa:P50119>
+  </rdac:C10004>
+</rdf:RDF>
